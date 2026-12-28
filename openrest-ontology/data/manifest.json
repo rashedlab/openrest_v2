@@ -1,0 +1,22 @@
+{
+  "source_release": "2026-12-28.4f53cda18c2b",
+  "source_release_date": "2026-12-28",
+  "facility_count": 0,
+  "triple_count": 25,
+  "ontology_version": "1.0.0",
+  "validation": "local constraints (SHACL engine not run)",
+  "files": {
+    "openrest.ttl": {
+      "bytes": 1935,
+      "sha256": "dd2b32bab17f1d07fd741e44a44a623a37b202e51e965c647f008a8f46cab514"
+    },
+    "openrest.jsonld": {
+      "bytes": 3670,
+      "sha256": "c5a65ee3b8b258b4a42ef7efb40a3fbd4db7497cf7d5e4bb600e06b917105e63"
+    },
+    "openrest.rdf": {
+      "bytes": 3140,
+      "sha256": "75025d7105065bf0d9c69dd8db465931b09c1df51f8d18844095676d83c0586a"
+    }
+  }
+}
